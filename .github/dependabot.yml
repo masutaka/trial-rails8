@@ -13,7 +13,7 @@ updates:
       default-days: 7
   - package-ecosystem: github-actions
     directory: "/"
-    open-pull-requests-limit: 99
+    open-pull-requests-limit: 0
     schedule:
       interval: "cron"
       cronjob: "0 19 1,16 * *"
