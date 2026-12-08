@@ -1,10 +1,8 @@
 # trial-rails8
 
 [![CI](https://github.com/masutaka/trial-rails8/actions/workflows/ci.yml/badge.svg?branch=main)][CI]
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)][DeepWiki]
 
 [CI]: https://github.com/masutaka/trial-rails8/actions/workflows/ci.yml?query=branch%3Amain
-[DeepWiki]: https://deepwiki.com/masutaka/trial-rails8
 
 Rails 8.1 の学習用リポジトリです。
 
